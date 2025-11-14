@@ -1,0 +1,720 @@
+/* Main Container */
+.loc_tab-table-container {
+  width: 100%;
+  height: 100vh;
+  background: #F2F7FA;
+  padding: 0;
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  position: relative;
+  z-index: 1000;
+}
+
+/* ------------------- Section Header ------------------- */
+.loc_tab-section-header {
+  display: flex;
+  align-items: center;
+  background-color: #F2F7FA;
+  padding: 12px 16px;
+  border-radius: 8px 8px 0 0;
+  margin: 16px 20px 0 20px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.loc_tab-section-title-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.loc_tab-section-title {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: clamp(18px, 4vw, 25px);
+  line-height: 1.2;
+  color: #1C212D;
+  margin: 0;
+}
+
+.loc_tab-checkbox-container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.loc_tab-checkbox-label {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: clamp(14px, 3vw, 16px);
+  line-height: 140%;
+  color: #1C212D;
+}
+
+.loc_tab-checkbox-container input[type="checkbox"] {
+  accent-color: #FCD730;
+  width: 16px;
+  height: 16px;
+}
+
+/* ------------------- Top Bar ------------------- */
+.loc_tab-top-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: #F2F7FA;
+  border-radius: 0 0 8px 8px;
+  margin: 0 20px 16px 20px;
+  flex-wrap: wrap;
+}
+
+/* Search Container */
+.loc_tab-search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 400px;
+  min-width: 200px;
+}
+
+.loc_tab-search-icon {
+  position: absolute;
+  left: 8px;
+  z-index: 1;
+  width: 16px;
+  height: 16px;
+  opacity: 0.6;
+}
+
+.loc_tab-search-input {
+  width: 400px;
+  border-radius: 6px;
+  padding: 10px 10px 10px 32px;
+  font-size: 14px;
+  border: none;
+  background-color: #ffffff;
+  color: #495057;
+  font-family: 'Roboto', sans-serif;
+}
+
+.loc_tab-search-input::placeholder {
+  color: #696974;
+}
+
+.loc_tab-search-input:focus {
+  outline: none;
+}
+
+/* Action Buttons */
+.loc_tab-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.loc_tab-btn {
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.loc_tab-btn-add {
+  background-color: #2258F8;
+  color: white;
+}
+
+.loc_tab-btn-add:hover {
+  background-color: #1a47d9;
+}
+
+.loc_tab-btn-refresh {
+  background-color: #42C700;
+  color: white;
+}
+
+.loc_tab-btn-refresh:hover {
+  background-color: #37a800;
+}
+
+.loc_tab-btn-close {
+  background-color: #6c757d;
+  color: white;
+}
+
+.loc_tab-btn-close:hover {
+  background-color: #5a6268;
+}
+
+/* Table Wrapper */
+.loc_tab-table-wrapper {
+  margin: 0 20px 20px 20px;
+  overflow: visible;
+  border-radius: 8px;
+}
+
+/* ===== TABLE STYLES (CardProduct Table Format) ===== */
+
+.loc_tab-table-scroll {
+  max-height: 700px;
+  max-width: 1200px;
+  overflow-y: auto;
+  overflow-x: auto;
+  border-radius: 8px;
+}
+
+.loc_tab-custom-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-family: sans-serif;
+  font-size: 14px;
+  width: 100%;
+}
+
+/* Create gap between header and body using pseudo-element */
+.loc_tab-custom-table tbody::before {
+  content: '';
+  display: block;
+  height: 16px;
+}
+
+/* ===== Header ===== */
+.loc_tab-custom-table thead {
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.loc_tab-custom-table thead::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -16px;
+  height: 16px;
+  background: #F2F7FA;
+  z-index: 1;
+}
+
+.loc_tab-custom-table thead th {
+  padding: 12px 10px;
+  background: #fff;
+  white-space: nowrap;
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  font-size: clamp(14px, 2.5vw, 16.79px);
+  line-height: 29.85px;
+  color: #3B4053;
+  border-top: 1px solid #DCE0EB;
+  border-bottom: 1px solid #DCE0EB;
+  border-left: none;
+  border-right: none;
+}
+
+.loc_tab-custom-table thead th:first-child {
+  border-left: 1px solid #DCE0EB;
+  border-radius: 8px 0 0 8px;
+}
+
+.loc_tab-custom-table thead th:last-child {
+  border-right: 1px solid #DCE0EB;
+  border-radius: 0 8px 8px 0;
+}
+
+/* ===== Sort Arrows ===== */
+.loc_tab-header-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 15px;
+}
+
+.loc_tab-header-text {
+  margin-right: 2px;
+}
+
+.loc_tab-sort-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: center;
+}
+
+.loc_tab-arrow.loc_tab-up1 {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-bottom: 5px solid #92929D;
+  cursor: pointer;
+}
+
+.loc_tab-arrow.loc_tab-down1 {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid #92929D;
+  cursor: pointer;
+}
+
+.loc_tab-arrow:hover {
+  opacity: 0.7;
+}
+
+/* ===== Body ===== */
+.loc_tab-custom-table tbody {
+  border-spacing: 0;
+}
+
+.loc_tab-custom-table tbody tr:nth-child(odd) {
+  background: #FFFFFF;
+}
+
+.loc_tab-custom-table tbody tr:nth-child(even) {
+  background: #FFFAE2;
+}
+
+.loc_tab-custom-table td {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: clamp(12px, 2vw, 15px);
+  text-align: center;
+  line-height: 140%;
+  color: #1C212D;
+  padding: 12px 8px;
+  border-bottom: 1px solid #DCE0EB;
+  border-right: 1px solid #DCE0EB;
+  white-space: nowrap;
+}
+
+.loc_tab-custom-table tbody tr:first-child td:first-child {
+  border-top-left-radius: 8px;
+}
+
+.loc_tab-custom-table tbody tr:first-child td:last-child {
+  border-top-right-radius: 8px;
+}
+
+.loc_tab-custom-table tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 8px;
+}
+
+.loc_tab-custom-table tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 8px;
+}
+
+.loc_tab-custom-table tbody tr:first-child td {
+  border-top: 1px solid #DCE0EB;
+}
+
+.loc_tab-custom-table tbody tr td:first-child {
+  border-left: 1px solid #DCE0EB;
+}
+
+.loc_tab-custom-table td:last-child {
+  border-right: 1px solid #DCE0EB;
+}
+
+/* Checkbox style */
+.loc_tab-custom-table input[type="checkbox"] {
+  accent-color: #FCD730;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* ------------------- Text Box ------------------- */
+.loc_tab-text-box {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(12px, 2vw, 15px);
+  border: 0.83px solid #D5D5D5;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #1C212D;
+  text-align: center;
+  padding: 4px 8px;
+  width: 100%;
+  max-width: 150px;
+  box-sizing: border-box;
+  display: inline-block;
+}
+
+/* ------------------- Inputs (date + select) ------------------- */
+.loc_tab-custom-table input[type="date"],
+.loc_tab-custom-table select {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  width: 160px;
+  border: 0.83px solid #D5D5D5;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #1C212D;
+  text-align: center;
+  padding: 4px 24px 4px 8px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='%2392929D' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 10px;
+  cursor: pointer;
+}
+
+/* ===== MODAL STYLES ===== */
+.loc_tab-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 9999;
+  padding: 20px;
+  padding-top: 30px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+/* Override wrapper styles when inside modal */
+.loc_tab-modal-overlay .location-add-location-wrapper {
+  position: relative;
+  background: none;
+  padding: 0;
+  width: 95%;
+  max-width: 1400px;
+  height: auto;
+  max-height: none;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 10000;
+}
+
+/* Ensure the location card has proper background and sizing */
+.loc_tab-modal-overlay .location-add-location-card {
+  background: white !important;
+  border-radius: 10px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3) !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: 90vh !important;
+  overflow: hidden !important;
+  padding: 20px !important;
+  position: relative !important;
+  z-index: 10001 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  margin-bottom: 20px !important;
+  box-sizing: border-box !important;
+}
+
+/* Header - Fixed height */
+.loc_tab-modal-overlay .location-add-form-header {
+  flex-shrink: 0;
+  margin-bottom: 10px;
+}
+
+.loc_tab-modal-overlay .location-add-divider {
+  flex-shrink: 0;
+  margin: 5px 0;
+}
+
+/* Table Structure - Flexible but contained */
+.loc_tab-modal-overlay .location-add-table-structure {
+  display: flex !important;
+  gap: 15px !important;
+  flex: 1 !important;
+  min-height: 0 !important;
+  padding: 10px 0 !important;
+}
+
+/* Left Column - Location Info */
+.loc_tab-modal-overlay .location-add-left-column {
+  flex: 1.5 !important;
+  min-height: 0 !important;
+}
+
+.loc_tab-modal-overlay .location-add-left-column .location-add-column-content {
+  padding: 15px !important;
+  height: calc(100% - 50px) !important;
+  overflow-y: auto !important;
+}
+
+.loc_tab-modal-overlay .location-add-row {
+  margin-bottom: 12px !important;
+}
+
+.loc_tab-modal-overlay .location-add-cell input {
+  padding: 8px !important;
+  font-size: 13px !important;
+}
+
+/* Right Column - Operation Hours */
+.loc_tab-modal-overlay .location-add-right-column {
+  flex: 1 !important;
+  min-height: 0 !important;
+}
+
+.loc_tab-modal-overlay .location-add-right-column .location-add-column-content {
+  padding: 15px !important;
+  height: calc(100% - 50px) !important;
+  overflow-y: auto !important;
+}
+
+.loc_tab-modal-overlay .location-add-op-row {
+  margin-bottom: 8px !important;
+}
+
+.loc_tab-modal-overlay .location-add-op-row label {
+  width: 80px !important;
+  font-size: 13px !important;
+}
+
+.loc_tab-modal-overlay .location-add-time-group {
+  width: 80px !important;
+}
+
+.loc_tab-modal-overlay .location-add-time-picker {
+  height: 28px !important;
+  font-size: 11px !important;
+  padding: 4px 6px !important;
+}
+
+/* Others Section - Fixed positioning */
+.loc_tab-modal-overlay .location-add-others-section {
+  flex-shrink: 0 !important;
+  width: 100% !important;
+  margin: 10px 0 !important;
+  height: auto !important;
+  min-height: 100px !important;
+}
+
+.loc_tab-modal-overlay .location-add-others-content {
+  padding: 15px 20px !important;
+  gap: 15px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+}
+
+.loc_tab-modal-overlay .location-add-others-row {
+  display: flex !important;
+  align-items: center !important;
+  gap: 15px !important;
+  width: 100% !important;
+}
+
+.loc_tab-modal-overlay .location-add-others-label {
+  font-size: 16px !important;
+  min-width: 150px !important;
+  font-weight: 400 !important;
+  color: #000 !important;
+}
+
+.loc_tab-modal-overlay .location-add-others-input,
+.loc_tab-modal-overlay .location-add-others-select {
+  height: 36px !important;
+  font-size: 13px !important;
+  padding: 8px 10px !important;
+  box-sizing: border-box !important;
+}
+
+.loc_tab-modal-overlay .location-add-others-input {
+  width: 70px !important;
+}
+
+.loc_tab-modal-overlay .location-add-others-select {
+  width: 120px !important;
+}
+
+/* Action Buttons - Fixed at bottom */
+.loc_tab-modal-overlay .location-add-form-actions {
+  flex-shrink: 0 !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+  gap: 15px !important;
+  margin: 10px 20px 10px 0 !important;
+  padding-top: 0 !important;
+  border-top: none !important;
+}
+
+.loc_tab-modal-overlay .location-add-save-btn,
+.loc_tab-modal-overlay .location-add-cancel-btn {
+  padding: 8px 20px !important;
+  font-size: 14px !important;
+}
+
+/* Column Headers - Compact */
+.loc_tab-modal-overlay .location-add-column-header {
+  padding: 10px 15px !important;
+  font-size: 16px !important;
+  flex-shrink: 0;
+}
+
+/* Prevent body scroll when modal is open */
+body.modal-open {
+  overflow: hidden;
+}
+
+/* =============== RESPONSIVE BREAKPOINTS =============== */
+
+/* Tablet and smaller screens */
+@media (max-width: 1024px) {
+  .loc_tab-table-wrapper {
+    padding: 12px;
+    border-radius: 8px;
+  }
+  
+  .loc_tab-top-bar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  
+  .loc_tab-action-buttons {
+    margin-left: auto;
+  }
+  
+  /* Table container adjusts to available space */
+  .loc_tab-table-scroll {
+    max-height: 700px;
+    max-width: calc(100vw - 48px);
+    overflow-y: auto;
+    overflow-x: auto;
+  }
+}
+
+/* Mobile landscape and portrait */
+@media (max-width: 768px) {
+  .loc_tab-table-wrapper {
+    padding: 8px;
+    margin: 8px;
+    border-radius: 6px;
+  }
+  
+  .loc_tab-section-header {
+    padding: 8px 12px;
+    flex-wrap: wrap;
+  }
+  
+  .loc_tab-top-bar {
+    padding: 8px 12px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .loc_tab-action-buttons {
+    margin-left: 0;
+    gap: 8px;
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  /* Responsive table container */
+  .loc_tab-table-scroll {
+    max-height: 700px;
+    max-width: calc(100vw - 32px);
+    overflow-y: auto;
+    overflow-x: auto;
+  }
+
+  .loc_tab-modal-overlay .location-add-location-wrapper {
+    width: 100% !important;
+    height: 100vh !important;
+    max-height: 100vh !important;
+  }
+  
+  .loc_tab-modal-overlay .location-add-location-card {
+    border-radius: 0 !important;
+    padding: 15px !important;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+  .loc_tab-table-wrapper {
+    padding: 6px;
+    margin: 4px;
+    border-radius: 4px;
+  }
+  
+  .loc_tab-section-header {
+    padding: 6px 8px;
+  }
+  
+  .loc_tab-section-title-container {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .loc_tab-top-bar {
+    padding: 6px 8px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+  
+  .loc_tab-search-container {
+    flex: 1;
+    min-width: auto;
+  }
+  
+  .loc_tab-action-buttons {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  /* Mobile responsive table */
+  .loc_tab-table-scroll {
+    max-height: 700px;
+    max-width: calc(100vw - 20px);
+    overflow-y: auto;
+    overflow-x: auto;
+  }
+  
+  .loc_tab-custom-table thead th,
+  .loc_tab-custom-table td {
+    padding: 10px 6px;
+    font-size: 12px;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 320px) {
+  .loc_tab-table-wrapper {
+    padding: 4px;
+    margin: 2px;
+  }
+  
+  .loc_tab-action-buttons {
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .loc_tab-table-scroll {
+    max-height: 600px;
+    max-width: calc(100vw - 16px);
+  }
+}
+
+.loc_tab-custom-table input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  cursor: pointer;
+}
+
+.loc_tab-custom-table select::-ms-expand {
+  display: none;
+}

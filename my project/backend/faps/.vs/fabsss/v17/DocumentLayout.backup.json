@@ -1,0 +1,112 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\selacto_projects\\FapssNexusServerApp\\backend\\faps\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B22B02CD-E194-4E34-BC56-1BB5440AA4AE}|fabsss\\fabsss.csproj|c:\\selacto_projects\\fapssnexusserverapp\\backend\\faps\\fabsss\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B22B02CD-E194-4E34-BC56-1BB5440AA4AE}|fabsss\\fabsss.csproj|solutionrelative:fabsss\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B22B02CD-E194-4E34-BC56-1BB5440AA4AE}|fabsss\\fabsss.csproj|c:\\selacto_projects\\fapssnexusserverapp\\backend\\faps\\fabsss\\fabsss.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{B22B02CD-E194-4E34-BC56-1BB5440AA4AE}|fabsss\\fabsss.csproj|solutionrelative:fabsss\\fabsss.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B22B02CD-E194-4E34-BC56-1BB5440AA4AE}|fabsss\\fabsss.csproj|c:\\selacto_projects\\fapssnexusserverapp\\backend\\faps\\fabsss\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B22B02CD-E194-4E34-BC56-1BB5440AA4AE}|fabsss\\fabsss.csproj|solutionrelative:fabsss\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B22B02CD-E194-4E34-BC56-1BB5440AA4AE}|fabsss\\fabsss.csproj|c:\\selacto_projects\\fapssnexusserverapp\\backend\\faps\\fabsss\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B22B02CD-E194-4E34-BC56-1BB5440AA4AE}|fabsss\\fabsss.csproj|solutionrelative:fabsss\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\selacto_projects\\FapssNexusServerApp\\backend\\faps\\fabsss\\Program.cs",
+              "RelativeDocumentMoniker": "fabsss\\Program.cs",
+              "ToolTip": "C:\\selacto_projects\\FapssNexusServerApp\\backend\\faps\\fabsss\\Program.cs",
+              "RelativeToolTip": "fabsss\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:24:38.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "fabsss",
+              "DocumentMoniker": "C:\\selacto_projects\\FapssNexusServerApp\\backend\\faps\\fabsss\\fabsss.csproj",
+              "RelativeDocumentMoniker": "fabsss\\fabsss.csproj",
+              "ToolTip": "C:\\selacto_projects\\FapssNexusServerApp\\backend\\faps\\fabsss\\fabsss.csproj",
+              "RelativeToolTip": "fabsss\\fabsss.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-13T11:24:09.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\selacto_projects\\FapssNexusServerApp\\backend\\faps\\fabsss\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "fabsss\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\selacto_projects\\FapssNexusServerApp\\backend\\faps\\fabsss\\Controllers\\UserController.cs",
+              "RelativeToolTip": "fabsss\\Controllers\\UserController.cs",
+              "ViewState": "AgIAACQBAAAAAAAAAADwv0EBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:12:42.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\selacto_projects\\FapssNexusServerApp\\backend\\faps\\fabsss\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "fabsss\\Models\\Product.cs",
+              "ToolTip": "C:\\selacto_projects\\FapssNexusServerApp\\backend\\faps\\fabsss\\Models\\Product.cs",
+              "RelativeToolTip": "fabsss\\Models\\Product.cs",
+              "ViewState": "AgIAANEEAAAAAAAAAAAAAO0EAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:55:01.802Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
